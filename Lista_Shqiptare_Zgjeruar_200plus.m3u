@@ -1,0 +1,596 @@
+#EXTM3U
+# KATALOG I ZGJERUAR I KANALEVE SHQIPTARE.
+# Emrat jane katalog, jo garanci se kanali transmeton online ose se perfshihet ne nje abonim.
+# Vetem hyrjet qe kane URL poshte tyre mund te tentohen ne IPTV.
+# 4 URL RTK jane kandidatura te nxjerra nga PDF-ja e perdoruesit dhe nuk jane verifikuar si funksionale.
+# Lista e bashkuar nga katalogu i perdoruesit.
+## Vetem emrat shqiptare/te lidhur me transmetues shqiptare; emrat nuk garantojne transmetim.
+## 4 URL RTK jane kandidatura nga PDF-ja dhe nuk u verifikuan si funksionale ne kete sesion.
+#EXTINF:-1 group-title="KOSOVE",RTK 1 TOKSOR
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",RTK 1
+http://stream1.rtkit.com:1935/rtk1stream/rtk1.stream/playlist.m3u8
+#EXTINF:-1 group-title="KOSOVE",RTK 2
+http://stream1.rtkit.com:1935/rtk2stream/rtk2.stream/playlist.m3u8
+#EXTINF:-1 group-title="KOSOVE",RTK 3
+http://stream1.rtkit.com:1935/rtk3stream/rtk3.stream/playlist.m3u8
+#EXTINF:-1 group-title="KOSOVE",RTK 4
+http://stream1.rtkit.com:1935/rtk4stream/rtk4.stream/playlist.m3u8
+#EXTINF:-1 group-title="KOSOVE",KTV
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",RTV 21 HD
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",RTV 21 Maqedonia
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",RTV 21 MIX
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",VIZION PLUS HD
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",RROKUM HD
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",TRIBUNA
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",DUKAGJINI TV
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",JUG TV
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",BESA
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",ZJARR HD
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",ALB UK HD
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",TRING ACTION
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",TRING SUPER HD
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",TRING LIFE
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",TRING 3+
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",TRING SHQIP
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",TRING INTERNACIONAL
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",ROZAFA SHKODER TV
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",KOHA TV (rtmp)
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="MAQEDONI",TV TETOVA
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="MAQEDONI",TV SHENJA
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",OPOJA TV CHANNALE
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",DASMA TV HD
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",ELRODI TV
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",TV ILIRIA
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Folk +
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",TIRANA 1
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",TV SHARRI HD
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",ALB MUSIC
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",DIASPORA TV
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",Era TV
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",TV Koha
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",Tribuna TV
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",Besa TV
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",RTV Zeri
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Folk Plus
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",21 Plus
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",21 Popullore
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Euro AL
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Opoja TV
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",dasma tv
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",BBF
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Click
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",Zjarr TV
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",Koha TV
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="MAQEDONI",Shenja TV
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",Rtv 21 Kosovo
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="MAQEDONI",21 Macedonia
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",21 Mix
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",ALB UK
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Vizion Plus
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",News 24
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",7 News
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Ora News
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Fax News
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Report TV
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Tring Tring
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Tring Kids
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Tip TV
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Kanali 7
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",RTV21
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Tring International
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Tring Super
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Tring World
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Jolly HD
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",klanks
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",ELRODI
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",TVSH
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",ORA NEWS HD
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",dukagjini
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",TRING SPORT NEWS
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="MAQEDONI",alsatm
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Tirana TV
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",RTV 21 Junior
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Living HD
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Apollon TV
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Tring Planet
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Smile
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",3 Plus
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Tring Max
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Channel ONE
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",RTK
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",TRING HISTORY
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",TELESPORT
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",RTV 21 Popullore
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",TVSH HD
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",TVSH [SD]
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Top Channel FHD
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Top Channel HD [SD]
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Klan FHD
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Klan HD [SD]
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Klan Plus HD
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Abc News HD
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Top News
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",Scan TV
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",AL: ZIK
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",AL: ROZAFA
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",AL: RROKUM
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",AL: JUG
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",AL: SHKODRA
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",AL: PEACE
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",AL: LLAPI
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",AL: DASMA
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="SHQIPERI_DHE_DIASPORE",AL: ALBUK HD
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",SYRI VISION (rtmp)
+# URL transmetimi publik/zyrtar nuk eshte konfirmuar; kjo hyrje eshte vetem katalog.
+#EXTINF:-1 group-title="KOSOVE",ATV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",Klan Kosova
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",Kanal 10
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",T7
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TeVe 1
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",First Channel
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",PRO 1 TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",Arta News
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Arberia 1
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Arberia 2
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Arberia 3
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Arberia 4 Muzike
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Arberia 5
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Arberia Retro Hits
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Arberia Arshi i Allahut
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Arberia Shpresa e Perendise
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Malisheva
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Mitrovica
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Prizreni
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Llapi
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Dielli
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Opoja
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Festina
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Opinion
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",Tema TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Puls
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV MOST
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",A-TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",AMOL TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",Antena 1 Vushtrri
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",Istogu Channel
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",Zeri TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",RTV Fontana
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",RTV Mir
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",RTV Ulpiana
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",RTV Vizioni
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",RTV Besa
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",RTV Iliria
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",RTV Islam
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Arbëria
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Sharri
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Uskana
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Pollogu
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Gostivari
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Kumanova
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Kërçova
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Dibra
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Struga
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Prespa
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Ilirida
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Dardania
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Liria
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Era
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Plus
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV Klan Macedonia
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",Alsat M
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",Koha TV Macedonia
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",TV2 Gostivar
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",Top Estrada
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",MTR 2
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",First Channel HD
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",DTV TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",RTI HD
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",Peace TV Albanian
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",21 Junior
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",RTV21 Plus
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",RTV21 NewsBiz
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",RTV21 Sport
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",K Sport 1
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",K Sport 2
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",K Sport 3
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",K Sport 4
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="KOSOVE",K Sport 5
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",RTSH 1
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",RTSH 2
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",RTSH 3
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",RTSH Sat
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",RTSH 24
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",RTSH Plus
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",RTSH Shkolle
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",RTSH Femije
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",RTSH Film
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",RTSH Sport
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",RTSH Shqip
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",RTSH Muzike
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",RTSH Kuvend
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",RTSH Agro
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",RTSH Gjirokastra
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",RTSH Korca
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",RTSH Kukesi
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",A2 CNN
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",ABC News
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Euronews Albania
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Top Channel
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Klan
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Klan Plus
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Klan News
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Klan Music
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Ora TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",MCN TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",CNA
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Syri TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Panorama TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",NTV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",IN TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Fieri TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Alpo TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",AdriaNet TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Korca Plus
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Skampa
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Apollon
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Bulqiza
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Johaniter
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV1 Channel
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV 7 Albania
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Rozafa
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Kopliku
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Shijak
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Gjirokastra
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Kukesi
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Tropoja
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Lezha
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV1 Shkoder
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Antena Shkoder
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Puka
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Mati
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Lushnja
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Saranda
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Vlora
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Elbasani
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Klan HD
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Klan Macedonia
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",AlbKanale Music TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Albanian Music TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Folk Plus TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Club TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Click TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Muse TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Melody TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Super Sonic TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Stinet
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Living TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Kanal D Drama
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Cufo TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Junior TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Bang Bang
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Bubble TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Tring Family
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Tring Comedy
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Tring Fantasy
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Tring Collection
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Tring Classic
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Tring Novelas
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Tring Jolly
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Tring Original
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Tring Sport 1
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Tring Sport 2
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Tring Sport 3
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Tring Sport 4
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Tring Sport 5
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Tring Sport 6
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Tring Sport 7
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",SuperSport 1
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",SuperSport 2
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",SuperSport 3
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",SuperSport 4
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",SuperSport 5
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",SuperSport 6
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",SuperSport 7
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Fax News HD
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",A1 Report
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Drita TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Premium Channel
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",TV Blue Sky
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Flutura TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="SHQIPERI",Shijak TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="DIASPORE",Alb UK News
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="DIASPORE",AlbDiaspora TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="DIASPORE",RTSH Satelit
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="DIASPORE",RTK Sat
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="DIASPORE",Albanian Diaspora TV
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="DIASPORE",TV Iliria Europe
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
+#EXTINF:-1 group-title="DIASPORE",Albania TV America
+# KATALOG: vetem emer kanali; nuk ka URL transmetimi te verifikuar.
